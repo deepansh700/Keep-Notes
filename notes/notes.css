@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f3f7ff, #dfe9ff);
+    color: #222;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 2rem;
+    text-align: center;
+    color: #1f3b7a;
+}
+
+.input-area {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    font-size: 1rem;
+    border: 1px solid #cdd6f0;
+    border-radius: 12px;
+    resize: vertical;
+    background: #f8fbff;
+}
+
+button {
+    width: fit-content;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 999px;
+    background: #4b6cf7;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #3d5bdb;
+}
+
+#notesContainer {
+    display: grid;
+    gap: 14px;
+}
+
+.note {
+    padding: 16px;
+    background: #f5f8ff;
+    border: 1px solid #e0e7ff;
+    border-radius: 14px;
+}
+
+.note p {
+    margin: 0 0 12px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.deleteBtn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 999px;
+    background: #ff5e5e;
+    color: white;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.deleteBtn:hover {
+    background: #e04b4b;
+}
